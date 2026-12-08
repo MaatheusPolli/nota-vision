@@ -1,0 +1,21 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_02",
+  "modelo": "claude-opus-5",
+  "uso": { "inputTokens": 1850, "outputTokens": 410, "cacheReadTokens": 1300, "cacheWriteTokens": 0 },
+  "input": {
+    "tipo": "cupom",
+    "emitente": { "nome": "MERCADO EXEMPLO LTDA", "cnpj": "11.222.333/0001-81" },
+    "emissao": "2024-09-15T14:32:00-03:00",
+    "itens": [
+      { "descricao": "ARROZ 5KG", "quantidade": 1, "valorUnitario": 27.9, "valorTotal": 27.9 },
+      { "descricao": "BANANA KG", "quantidade": 0.535, "valorUnitario": 6.99, "valorTotal": 3.74 },
+      { "descricao": "LEITE 1L", "quantidade": 3, "valorUnitario": 4.19, "valorTotal": 12.57 }
+    ],
+    "subtotal": 44.21,
+    "desconto": 2,
+    "total": 47.21,
+    "formaPagamento": "PIX",
+    "camposIncertos": []
+  }
+}

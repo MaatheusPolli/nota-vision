@@ -1,0 +1,15 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_03",
+  "modelo": "claude-opus-5",
+  "uso": { "inputTokens": 1850, "outputTokens": 380 },
+  "input": {
+    "tipo": "cupom",
+    "emitente": { "nome": "MERCADO EXEMPLO LTDA" },
+    "emissao": "2024-09-15T14:32:00-03:00",
+    "itens": [{ "descricao": "ARROZ 5KG", "quantidade": "1", "valorUnitario": 27.9, "valorTotal": 27.9 }],
+    "subtotal": 27.9,
+    "total": 27.9,
+    "observacao": "campo inventado"
+  }
+}

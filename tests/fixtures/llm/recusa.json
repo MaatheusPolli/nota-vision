@@ -1,0 +1,7 @@
+{
+  "tipo": "sem_tool",
+  "texto": "Não consigo identificar um documento fiscal nesta imagem.",
+  "motivo": "end_turn",
+  "modelo": "claude-opus-5",
+  "uso": { "inputTokens": 1700, "outputTokens": 30 }
+}
