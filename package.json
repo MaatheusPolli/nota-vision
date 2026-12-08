@@ -1,0 +1,28 @@
+{
+  "name": "nota-vision",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "build": "pnpm -r --if-present build",
+    "dev:api": "pnpm --filter @nota-vision/api dev",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p apps/web/tsconfig.json",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "dev:web": "pnpm --filter @nota-vision/web dev",
+    "demo": "pnpm --filter @nota-vision/api demo",
+    "eval:dataset": "tsx eval/gerar-dataset.ts",
+    "eval": "tsx eval/run-eval.ts"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^0.129.0",
+    "@types/node": "^20.14.0",
+    "@vitest/coverage-v8": "^2.1.0",
+    "fastify": "^5.12.5",
+    "sharp": "^0.35.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
