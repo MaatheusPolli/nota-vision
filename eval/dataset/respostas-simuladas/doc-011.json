@@ -1,0 +1,68 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_10",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "POSTO CAMINHO CERTO",
+      "cnpj": "30.574.933/0001-53"
+    },
+    "emissao": "2024-06-02T19:07:00-03:00",
+    "itens": [
+      {
+        "descricao": "LEITE INTEGRAL 1L",
+        "quantidade": 3,
+        "valorUnitario": 4.19,
+        "valorTotal": 12.57
+      },
+      {
+        "descricao": "TOMATE ITALIANO KG",
+        "quantidade": 2.219,
+        "valorUnitario": 7.49,
+        "valorTotal": 16.62
+      },
+      {
+        "descricao": "TOMATE ITALIANO KG",
+        "quantidade": 2.617,
+        "valorUnitario": 7.49,
+        "valorTotal": 19.6
+      },
+      {
+        "descricao": "TOMATE ITALIANO KG",
+        "quantidade": 2.36,
+        "valorUnitario": 7.49,
+        "valorTotal": 17.68
+      },
+      {
+        "descricao": "SABONETE 90G",
+        "quantidade": 1,
+        "valorUnitario": 1.99,
+        "valorTotal": 1.99
+      },
+      {
+        "descricao": "DIPIRONA 500MG 10CP",
+        "quantidade": 2,
+        "valorUnitario": 8.99,
+        "valorTotal": 17.98
+      },
+      {
+        "descricao": "CADERNO 96 FLS",
+        "quantidade": 1,
+        "valorUnitario": 14.9,
+        "valorTotal": 14.9
+      }
+    ],
+    "subtotal": 101.34,
+    "desconto": 0,
+    "total": 101.34,
+    "formaPagamento": "CARTAO CREDITO",
+    "chaveAcesso": "35240630574933000153650010000000111925174191",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1880,
+    "outputTokens": 565,
+    "cacheReadTokens": 1300
+  }
+}

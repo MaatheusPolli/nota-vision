@@ -1,0 +1,31 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_29",
+  "input": {
+    "tipo": "recibo",
+    "emitente": {
+      "nome": "HORTIFRUTI VERDE VIDA",
+      "cnpj": "99.980.980/0001-01"
+    },
+    "emissao": "2024-01-09T16:15:00-03:00",
+    "itens": [
+      {
+        "descricao": "MANTEIGA 200G",
+        "quantidade": 2,
+        "valorUnitario": 12.5,
+        "valorTotal": 25
+      }
+    ],
+    "subtotal": 25,
+    "desconto": 0,
+    "total": 25,
+    "formaPagamento": "DINHEIRO",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1640,
+    "outputTokens": 295,
+    "cacheReadTokens": 1300
+  }
+}

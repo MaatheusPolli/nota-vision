@@ -1,0 +1,1428 @@
+[
+  {
+    "id": "doc-001",
+    "imagem": "imagens/doc-001.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "LOJA DE UTILIDADES CASA",
+        "cnpj": "59.802.455/0001-73"
+      },
+      "emissao": "2024-05-21T07:49:00-03:00",
+      "itens": [
+        {
+          "descricao": "GASOLINA COMUM L",
+          "quantidade": 1.679,
+          "valorUnitario": 5.89,
+          "valorTotal": 9.89
+        },
+        {
+          "descricao": "GASOLINA COMUM L",
+          "quantidade": 1.856,
+          "valorUnitario": 5.89,
+          "valorTotal": 10.93
+        },
+        {
+          "descricao": "ARROZ TIPO 1 5KG",
+          "quantidade": 3,
+          "valorUnitario": 27.9,
+          "valorTotal": 83.7
+        },
+        {
+          "descricao": "PAO FRANCES KG",
+          "quantidade": 1.79,
+          "valorUnitario": 16.9,
+          "valorTotal": 30.25
+        },
+        {
+          "descricao": "LEITE INTEGRAL 1L",
+          "quantidade": 1,
+          "valorUnitario": 4.19,
+          "valorTotal": 4.19
+        },
+        {
+          "descricao": "CADERNO 96 FLS",
+          "quantidade": 1,
+          "valorUnitario": 14.9,
+          "valorTotal": 14.9
+        }
+      ],
+      "subtotal": 153.86,
+      "desconto": 7.69,
+      "total": 146.17,
+      "formaPagamento": "DINHEIRO",
+      "chaveAcesso": "35240559802455000173650010000000011767273895"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-002",
+    "imagem": "imagens/doc-002.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "FARMACIA SAUDE TOTAL",
+        "cnpj": "47.123.961/0001-57"
+      },
+      "emissao": "2024-09-26T09:10:00-03:00",
+      "itens": [
+        {
+          "descricao": "CADERNO 96 FLS",
+          "quantidade": 3,
+          "valorUnitario": 14.9,
+          "valorTotal": 44.7
+        },
+        {
+          "descricao": "PAO FRANCES KG",
+          "quantidade": 2.589,
+          "valorUnitario": 16.9,
+          "valorTotal": 43.75
+        },
+        {
+          "descricao": "DETERGENTE 500ML",
+          "quantidade": 2,
+          "valorUnitario": 2.79,
+          "valorTotal": 5.58
+        }
+      ],
+      "subtotal": 94.03,
+      "desconto": 0,
+      "total": 94.03,
+      "formaPagamento": "CARTAO DEBITO",
+      "chaveAcesso": "35240947123961000157650010000000021872504519"
+    },
+    "errosSimulados": [
+      "total com um dígito mal lido (+5,00)"
+    ]
+  },
+  {
+    "id": "doc-003",
+    "imagem": "imagens/doc-003.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "HORTIFRUTI VERDE VIDA",
+        "cnpj": "31.827.888/0001-64"
+      },
+      "emissao": "2024-04-05T20:22:00-03:00",
+      "itens": [
+        {
+          "descricao": "ARROZ TIPO 1 5KG",
+          "quantidade": 1,
+          "valorUnitario": 27.9,
+          "valorTotal": 27.9
+        },
+        {
+          "descricao": "BANANA PRATA KG",
+          "quantidade": 0.879,
+          "valorUnitario": 6.99,
+          "valorTotal": 6.14
+        },
+        {
+          "descricao": "DETERGENTE 500ML",
+          "quantidade": 3,
+          "valorUnitario": 2.79,
+          "valorTotal": 8.37
+        },
+        {
+          "descricao": "FEIJAO CARIOCA 1KG",
+          "quantidade": 3,
+          "valorUnitario": 8.49,
+          "valorTotal": 25.47
+        }
+      ],
+      "subtotal": 67.88,
+      "desconto": 0,
+      "total": 67.88,
+      "formaPagamento": "DINHEIRO",
+      "chaveAcesso": "35240431827888000164650010000000031979122550"
+    },
+    "errosSimulados": [
+      "CNPJ com dígito trocado"
+    ]
+  },
+  {
+    "id": "doc-004",
+    "imagem": "imagens/doc-004.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "FARMACIA SAUDE TOTAL",
+        "cnpj": "43.798.807/0001-24"
+      },
+      "emissao": "2024-05-23T18:30:00-03:00",
+      "itens": [
+        {
+          "descricao": "GASOLINA COMUM L",
+          "quantidade": 2.076,
+          "valorUnitario": 5.89,
+          "valorTotal": 12.23
+        },
+        {
+          "descricao": "FEIJAO CARIOCA 1KG",
+          "quantidade": 3,
+          "valorUnitario": 8.49,
+          "valorTotal": 25.47
+        },
+        {
+          "descricao": "PAO FRANCES KG",
+          "quantidade": 1.982,
+          "valorUnitario": 16.9,
+          "valorTotal": 33.5
+        },
+        {
+          "descricao": "CAFE TORRADO 500G",
+          "quantidade": 1,
+          "valorUnitario": 18.49,
+          "valorTotal": 18.49
+        },
+        {
+          "descricao": "ARROZ TIPO 1 5KG",
+          "quantidade": 3,
+          "valorUnitario": 27.9,
+          "valorTotal": 83.7
+        },
+        {
+          "descricao": "REFEICAO SELF SERVICE KG",
+          "quantidade": 0.362,
+          "valorUnitario": 69.9,
+          "valorTotal": 25.3
+        },
+        {
+          "descricao": "REFEICAO SELF SERVICE KG",
+          "quantidade": 0.667,
+          "valorUnitario": 69.9,
+          "valorTotal": 46.62
+        }
+      ],
+      "subtotal": 245.31,
+      "desconto": 0,
+      "total": 245.31,
+      "formaPagamento": "CARTAO DEBITO",
+      "chaveAcesso": "35240543798807000124650010000000041350096283"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-005",
+    "imagem": "imagens/doc-005.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "PADARIA PAO DOURADO",
+        "cnpj": "34.866.524/0001-81"
+      },
+      "emissao": "2024-08-20T18:45:00-03:00",
+      "itens": [
+        {
+          "descricao": "LEITE INTEGRAL 1L",
+          "quantidade": 3,
+          "valorUnitario": 4.19,
+          "valorTotal": 12.57
+        },
+        {
+          "descricao": "DETERGENTE 500ML",
+          "quantidade": 1,
+          "valorUnitario": 2.79,
+          "valorTotal": 2.79
+        },
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 3,
+          "valorUnitario": 8.99,
+          "valorTotal": 26.97
+        },
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 1,
+          "valorUnitario": 8.99,
+          "valorTotal": 8.99
+        },
+        {
+          "descricao": "TOMATE ITALIANO KG",
+          "quantidade": 1.637,
+          "valorUnitario": 7.49,
+          "valorTotal": 12.26
+        },
+        {
+          "descricao": "AGUA MINERAL 1,5L",
+          "quantidade": 1,
+          "valorUnitario": 3.5,
+          "valorTotal": 3.5
+        }
+      ],
+      "subtotal": 67.08,
+      "desconto": 0,
+      "total": 67.08,
+      "formaPagamento": "CARTAO DEBITO",
+      "chaveAcesso": "35240834866524000181650010000000051122363520"
+    },
+    "errosSimulados": [
+      "CNPJ com dígito trocado"
+    ]
+  },
+  {
+    "id": "doc-006",
+    "imagem": "imagens/doc-006.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "RESTAURANTE SABOR CASEIRO",
+        "cnpj": "17.092.095/0001-13"
+      },
+      "emissao": "2024-08-18T12:05:00-03:00",
+      "itens": [
+        {
+          "descricao": "CAFE TORRADO 500G",
+          "quantidade": 3,
+          "valorUnitario": 18.49,
+          "valorTotal": 55.47
+        },
+        {
+          "descricao": "AGUA MINERAL 1,5L",
+          "quantidade": 2,
+          "valorUnitario": 3.5,
+          "valorTotal": 7
+        },
+        {
+          "descricao": "ARROZ TIPO 1 5KG",
+          "quantidade": 2,
+          "valorUnitario": 27.9,
+          "valorTotal": 55.8
+        },
+        {
+          "descricao": "DETERGENTE 500ML",
+          "quantidade": 1,
+          "valorUnitario": 2.79,
+          "valorTotal": 2.79
+        },
+        {
+          "descricao": "LEITE INTEGRAL 1L",
+          "quantidade": 1,
+          "valorUnitario": 4.19,
+          "valorTotal": 4.19
+        }
+      ],
+      "subtotal": 125.25,
+      "desconto": 0,
+      "total": 125.25,
+      "formaPagamento": "CARTAO CREDITO",
+      "chaveAcesso": "35240817092095000113650010000000061031078078"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-007",
+    "imagem": "imagens/doc-007.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "LOJA DE UTILIDADES CASA",
+        "cnpj": "08.717.030/0001-25"
+      },
+      "emissao": "2024-02-04T08:32:00-03:00",
+      "itens": [
+        {
+          "descricao": "ARROZ TIPO 1 5KG",
+          "quantidade": 3,
+          "valorUnitario": 27.9,
+          "valorTotal": 83.7
+        },
+        {
+          "descricao": "DETERGENTE 500ML",
+          "quantidade": 2,
+          "valorUnitario": 2.79,
+          "valorTotal": 5.58
+        },
+        {
+          "descricao": "REFEICAO SELF SERVICE KG",
+          "quantidade": 0.896,
+          "valorUnitario": 69.9,
+          "valorTotal": 62.63
+        },
+        {
+          "descricao": "PAO FRANCES KG",
+          "quantidade": 0.555,
+          "valorUnitario": 16.9,
+          "valorTotal": 9.38
+        }
+      ],
+      "subtotal": 161.29,
+      "desconto": 0,
+      "total": 161.29,
+      "formaPagamento": "CARTAO CREDITO",
+      "chaveAcesso": "35240208717030000125650010000000071541486101"
+    },
+    "errosSimulados": [
+      "chave de acesso com dígito faltando lido como 0"
+    ]
+  },
+  {
+    "id": "doc-008",
+    "imagem": "imagens/doc-008.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "PAPELARIA ESCOLAR ABC",
+        "cnpj": "73.720.116/0001-79"
+      },
+      "emissao": "2024-07-14T08:22:00-03:00",
+      "itens": [
+        {
+          "descricao": "GASOLINA COMUM L",
+          "quantidade": 1.786,
+          "valorUnitario": 5.89,
+          "valorTotal": 10.52
+        },
+        {
+          "descricao": "CADERNO 96 FLS",
+          "quantidade": 3,
+          "valorUnitario": 14.9,
+          "valorTotal": 44.7
+        },
+        {
+          "descricao": "PAO FRANCES KG",
+          "quantidade": 0.58,
+          "valorUnitario": 16.9,
+          "valorTotal": 9.8
+        },
+        {
+          "descricao": "AGUA MINERAL 1,5L",
+          "quantidade": 1,
+          "valorUnitario": 3.5,
+          "valorTotal": 3.5
+        },
+        {
+          "descricao": "DETERGENTE 500ML",
+          "quantidade": 1,
+          "valorUnitario": 2.79,
+          "valorTotal": 2.79
+        }
+      ],
+      "subtotal": 71.31,
+      "desconto": 0,
+      "total": 71.31,
+      "formaPagamento": "CARTAO CREDITO",
+      "chaveAcesso": "35240773720116000179650010000000081776775517"
+    },
+    "errosSimulados": [
+      "descrição com erro de OCR"
+    ]
+  },
+  {
+    "id": "doc-009",
+    "imagem": "imagens/doc-009.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "LOJA DE UTILIDADES CASA",
+        "cnpj": "39.861.934/0001-53"
+      },
+      "emissao": "2024-08-04T09:52:00-03:00",
+      "itens": [
+        {
+          "descricao": "DETERGENTE 500ML",
+          "quantidade": 2,
+          "valorUnitario": 2.79,
+          "valorTotal": 5.58
+        },
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 3,
+          "valorUnitario": 8.99,
+          "valorTotal": 26.97
+        },
+        {
+          "descricao": "MANTEIGA 200G",
+          "quantidade": 2,
+          "valorUnitario": 12.5,
+          "valorTotal": 25
+        },
+        {
+          "descricao": "SABONETE 90G",
+          "quantidade": 3,
+          "valorUnitario": 1.99,
+          "valorTotal": 5.97
+        },
+        {
+          "descricao": "LEITE INTEGRAL 1L",
+          "quantidade": 2,
+          "valorUnitario": 4.19,
+          "valorTotal": 8.38
+        },
+        {
+          "descricao": "LEITE INTEGRAL 1L",
+          "quantidade": 3,
+          "valorUnitario": 4.19,
+          "valorTotal": 12.57
+        },
+        {
+          "descricao": "MANTEIGA 200G",
+          "quantidade": 2,
+          "valorUnitario": 12.5,
+          "valorTotal": 25
+        }
+      ],
+      "subtotal": 109.47,
+      "desconto": 0,
+      "total": 109.47,
+      "formaPagamento": "DINHEIRO",
+      "chaveAcesso": "35240839861934000153650010000000091948762722"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-010",
+    "imagem": "imagens/doc-010.jpg",
+    "gabarito": {
+      "tipo": "recibo",
+      "emitente": {
+        "nome": "PAPELARIA ESCOLAR ABC",
+        "cnpj": "19.237.869/0001-82"
+      },
+      "emissao": "2024-02-20T19:47:00-03:00",
+      "itens": [
+        {
+          "descricao": "BANANA PRATA KG",
+          "quantidade": 1.018,
+          "valorUnitario": 6.99,
+          "valorTotal": 7.12
+        }
+      ],
+      "subtotal": 7.12,
+      "desconto": 0.36,
+      "total": 6.76,
+      "formaPagamento": "PIX"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-011",
+    "imagem": "imagens/doc-011.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "POSTO CAMINHO CERTO",
+        "cnpj": "30.574.933/0001-53"
+      },
+      "emissao": "2024-06-02T19:07:00-03:00",
+      "itens": [
+        {
+          "descricao": "LEITE INTEGRAL 1L",
+          "quantidade": 3,
+          "valorUnitario": 4.19,
+          "valorTotal": 12.57
+        },
+        {
+          "descricao": "TOMATE ITALIANO KG",
+          "quantidade": 2.219,
+          "valorUnitario": 7.49,
+          "valorTotal": 16.62
+        },
+        {
+          "descricao": "TOMATE ITALIANO KG",
+          "quantidade": 2.617,
+          "valorUnitario": 7.49,
+          "valorTotal": 19.6
+        },
+        {
+          "descricao": "TOMATE ITALIANO KG",
+          "quantidade": 2.36,
+          "valorUnitario": 7.49,
+          "valorTotal": 17.68
+        },
+        {
+          "descricao": "SABONETE 90G",
+          "quantidade": 1,
+          "valorUnitario": 1.99,
+          "valorTotal": 1.99
+        },
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 2,
+          "valorUnitario": 8.99,
+          "valorTotal": 17.98
+        },
+        {
+          "descricao": "CADERNO 96 FLS",
+          "quantidade": 1,
+          "valorUnitario": 14.9,
+          "valorTotal": 14.9
+        }
+      ],
+      "subtotal": 101.34,
+      "desconto": 0,
+      "total": 101.34,
+      "formaPagamento": "CARTAO CREDITO",
+      "chaveAcesso": "35240630574933000153650010000000111925174191"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-012",
+    "imagem": "imagens/doc-012.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "HORTIFRUTI VERDE VIDA",
+        "cnpj": "26.959.388/0001-46"
+      },
+      "emissao": "2024-05-10T07:36:00-03:00",
+      "itens": [
+        {
+          "descricao": "REFEICAO SELF SERVICE KG",
+          "quantidade": 1.43,
+          "valorUnitario": 69.9,
+          "valorTotal": 99.96
+        },
+        {
+          "descricao": "TOMATE ITALIANO KG",
+          "quantidade": 2.518,
+          "valorUnitario": 7.49,
+          "valorTotal": 18.86
+        },
+        {
+          "descricao": "TOMATE ITALIANO KG",
+          "quantidade": 1.369,
+          "valorUnitario": 7.49,
+          "valorTotal": 10.25
+        },
+        {
+          "descricao": "CAFE TORRADO 500G",
+          "quantidade": 1,
+          "valorUnitario": 18.49,
+          "valorTotal": 18.49
+        },
+        {
+          "descricao": "AGUA MINERAL 1,5L",
+          "quantidade": 3,
+          "valorUnitario": 3.5,
+          "valorTotal": 10.5
+        },
+        {
+          "descricao": "DETERGENTE 500ML",
+          "quantidade": 2,
+          "valorUnitario": 2.79,
+          "valorTotal": 5.58
+        }
+      ],
+      "subtotal": 163.64,
+      "desconto": 8.18,
+      "total": 155.46,
+      "formaPagamento": "PIX",
+      "chaveAcesso": "35240526959388000146650010000000121510334524"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-013",
+    "imagem": "imagens/doc-013.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "FARMACIA SAUDE TOTAL",
+        "cnpj": "93.224.188/0001-32"
+      },
+      "emissao": "2024-04-17T08:38:00-03:00",
+      "itens": [
+        {
+          "descricao": "TOMATE ITALIANO KG",
+          "quantidade": 2.682,
+          "valorUnitario": 7.49,
+          "valorTotal": 20.09
+        },
+        {
+          "descricao": "REFEICAO SELF SERVICE KG",
+          "quantidade": 1.983,
+          "valorUnitario": 69.9,
+          "valorTotal": 138.61
+        },
+        {
+          "descricao": "SABONETE 90G",
+          "quantidade": 3,
+          "valorUnitario": 1.99,
+          "valorTotal": 5.97
+        },
+        {
+          "descricao": "CADERNO 96 FLS",
+          "quantidade": 2,
+          "valorUnitario": 14.9,
+          "valorTotal": 29.8
+        }
+      ],
+      "subtotal": 194.47,
+      "desconto": 0,
+      "total": 194.47,
+      "formaPagamento": "DINHEIRO",
+      "chaveAcesso": "35240493224188000132650010000000131590798533"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-014",
+    "imagem": "imagens/doc-014.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "RESTAURANTE SABOR CASEIRO",
+        "cnpj": "54.113.616/0001-06"
+      },
+      "emissao": "2024-09-03T07:43:00-03:00",
+      "itens": [
+        {
+          "descricao": "DETERGENTE 500ML",
+          "quantidade": 2,
+          "valorUnitario": 2.79,
+          "valorTotal": 5.58
+        },
+        {
+          "descricao": "CAFE TORRADO 500G",
+          "quantidade": 1,
+          "valorUnitario": 18.49,
+          "valorTotal": 18.49
+        },
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 1,
+          "valorUnitario": 8.99,
+          "valorTotal": 8.99
+        },
+        {
+          "descricao": "LEITE INTEGRAL 1L",
+          "quantidade": 2,
+          "valorUnitario": 4.19,
+          "valorTotal": 8.38
+        },
+        {
+          "descricao": "PAO FRANCES KG",
+          "quantidade": 1.995,
+          "valorUnitario": 16.9,
+          "valorTotal": 33.72
+        },
+        {
+          "descricao": "PAO FRANCES KG",
+          "quantidade": 2.341,
+          "valorUnitario": 16.9,
+          "valorTotal": 39.56
+        },
+        {
+          "descricao": "AGUA MINERAL 1,5L",
+          "quantidade": 1,
+          "valorUnitario": 3.5,
+          "valorTotal": 3.5
+        }
+      ],
+      "subtotal": 118.22,
+      "desconto": 0,
+      "total": 118.22,
+      "formaPagamento": "CARTAO CREDITO",
+      "chaveAcesso": "35240954113616000106650010000000141137402069"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-015",
+    "imagem": "imagens/doc-015.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "PADARIA PAO DOURADO",
+        "cnpj": "11.804.339/0001-67"
+      },
+      "emissao": "2024-07-05T20:31:00-03:00",
+      "itens": [
+        {
+          "descricao": "PAO FRANCES KG",
+          "quantidade": 1.133,
+          "valorUnitario": 16.9,
+          "valorTotal": 19.15
+        }
+      ],
+      "subtotal": 19.15,
+      "desconto": 0.96,
+      "total": 18.19,
+      "formaPagamento": "CARTAO CREDITO",
+      "chaveAcesso": "35240711804339000167650010000000151522058812"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-016",
+    "imagem": "imagens/doc-016.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "POSTO CAMINHO CERTO",
+        "cnpj": "97.081.696/0001-60"
+      },
+      "emissao": "2024-09-02T18:18:00-03:00",
+      "itens": [
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 3,
+          "valorUnitario": 8.99,
+          "valorTotal": 26.97
+        },
+        {
+          "descricao": "CADERNO 96 FLS",
+          "quantidade": 1,
+          "valorUnitario": 14.9,
+          "valorTotal": 14.9
+        },
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 2,
+          "valorUnitario": 8.99,
+          "valorTotal": 17.98
+        },
+        {
+          "descricao": "ARROZ TIPO 1 5KG",
+          "quantidade": 3,
+          "valorUnitario": 27.9,
+          "valorTotal": 83.7
+        }
+      ],
+      "subtotal": 143.55,
+      "desconto": 0,
+      "total": 143.55,
+      "formaPagamento": "DINHEIRO",
+      "chaveAcesso": "35240997081696000160650010000000161605410160"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-017",
+    "imagem": "imagens/doc-017.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "PADARIA PAO DOURADO",
+        "cnpj": "72.136.957/0001-70"
+      },
+      "emissao": "2024-05-21T09:39:00-03:00",
+      "itens": [
+        {
+          "descricao": "REFEICAO SELF SERVICE KG",
+          "quantidade": 1.613,
+          "valorUnitario": 69.9,
+          "valorTotal": 112.75
+        },
+        {
+          "descricao": "TOMATE ITALIANO KG",
+          "quantidade": 1.448,
+          "valorUnitario": 7.49,
+          "valorTotal": 10.85
+        }
+      ],
+      "subtotal": 123.6,
+      "desconto": 0,
+      "total": 123.6,
+      "formaPagamento": "DINHEIRO",
+      "chaveAcesso": "35240572136957000170650010000000171839752559"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-018",
+    "imagem": "imagens/doc-018.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "MERCADO BOM PRECO LTDA",
+        "cnpj": "23.087.783/0001-98"
+      },
+      "emissao": "2024-02-02T11:30:00-03:00",
+      "itens": [
+        {
+          "descricao": "LEITE INTEGRAL 1L",
+          "quantidade": 1,
+          "valorUnitario": 4.19,
+          "valorTotal": 4.19
+        },
+        {
+          "descricao": "MANTEIGA 200G",
+          "quantidade": 1,
+          "valorUnitario": 12.5,
+          "valorTotal": 12.5
+        }
+      ],
+      "subtotal": 16.69,
+      "desconto": 0.83,
+      "total": 15.86,
+      "formaPagamento": "CARTAO DEBITO",
+      "chaveAcesso": "35240223087783000198650010000000181434753418"
+    },
+    "errosSimulados": [
+      "total com um dígito mal lido (+5,00)"
+    ]
+  },
+  {
+    "id": "doc-019",
+    "imagem": "imagens/doc-019.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "PADARIA PAO DOURADO",
+        "cnpj": "45.652.491/0001-93"
+      },
+      "emissao": "2024-01-16T18:23:00-03:00",
+      "itens": [
+        {
+          "descricao": "LEITE INTEGRAL 1L",
+          "quantidade": 3,
+          "valorUnitario": 4.19,
+          "valorTotal": 12.57
+        },
+        {
+          "descricao": "CADERNO 96 FLS",
+          "quantidade": 1,
+          "valorUnitario": 14.9,
+          "valorTotal": 14.9
+        },
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 3,
+          "valorUnitario": 8.99,
+          "valorTotal": 26.97
+        }
+      ],
+      "subtotal": 54.44,
+      "desconto": 2.72,
+      "total": 51.72,
+      "formaPagamento": "PIX",
+      "chaveAcesso": "35240145652491000193650010000000191808445024"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-020",
+    "imagem": "imagens/doc-020.jpg",
+    "gabarito": {
+      "tipo": "recibo",
+      "emitente": {
+        "nome": "LOJA DE UTILIDADES CASA",
+        "cnpj": "22.153.573/0001-98"
+      },
+      "emissao": "2024-09-10T16:45:00-03:00",
+      "itens": [
+        {
+          "descricao": "AGUA MINERAL 1,5L",
+          "quantidade": 1,
+          "valorUnitario": 3.5,
+          "valorTotal": 3.5
+        }
+      ],
+      "subtotal": 3.5,
+      "desconto": 0.18,
+      "total": 3.32,
+      "formaPagamento": "DINHEIRO"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-021",
+    "imagem": "imagens/doc-021.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "MERCADO BOM PRECO LTDA",
+        "cnpj": "58.163.308/0001-38"
+      },
+      "emissao": "2024-07-06T19:00:00-03:00",
+      "itens": [
+        {
+          "descricao": "CAFE TORRADO 500G",
+          "quantidade": 1,
+          "valorUnitario": 18.49,
+          "valorTotal": 18.49
+        },
+        {
+          "descricao": "LEITE INTEGRAL 1L",
+          "quantidade": 1,
+          "valorUnitario": 4.19,
+          "valorTotal": 4.19
+        },
+        {
+          "descricao": "CAFE TORRADO 500G",
+          "quantidade": 2,
+          "valorUnitario": 18.49,
+          "valorTotal": 36.98
+        }
+      ],
+      "subtotal": 59.66,
+      "desconto": 0,
+      "total": 59.66,
+      "formaPagamento": "DINHEIRO",
+      "chaveAcesso": "35240758163308000138650010000000211305747326"
+    },
+    "errosSimulados": [
+      "item omitido"
+    ]
+  },
+  {
+    "id": "doc-022",
+    "imagem": "imagens/doc-022.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "PADARIA PAO DOURADO",
+        "cnpj": "76.063.261/0001-12"
+      },
+      "emissao": "2024-01-04T09:21:00-03:00",
+      "itens": [
+        {
+          "descricao": "DETERGENTE 500ML",
+          "quantidade": 3,
+          "valorUnitario": 2.79,
+          "valorTotal": 8.37
+        },
+        {
+          "descricao": "BANANA PRATA KG",
+          "quantidade": 1.133,
+          "valorUnitario": 6.99,
+          "valorTotal": 7.92
+        },
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 1,
+          "valorUnitario": 8.99,
+          "valorTotal": 8.99
+        },
+        {
+          "descricao": "CAFE TORRADO 500G",
+          "quantidade": 3,
+          "valorUnitario": 18.49,
+          "valorTotal": 55.47
+        },
+        {
+          "descricao": "AGUA MINERAL 1,5L",
+          "quantidade": 2,
+          "valorUnitario": 3.5,
+          "valorTotal": 7
+        }
+      ],
+      "subtotal": 87.75,
+      "desconto": 0,
+      "total": 87.75,
+      "formaPagamento": "CARTAO DEBITO",
+      "chaveAcesso": "35240176063261000112650010000000221693794199"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-023",
+    "imagem": "imagens/doc-023.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "HORTIFRUTI VERDE VIDA",
+        "cnpj": "55.550.418/0001-64"
+      },
+      "emissao": "2024-06-27T09:04:00-03:00",
+      "itens": [
+        {
+          "descricao": "CADERNO 96 FLS",
+          "quantidade": 3,
+          "valorUnitario": 14.9,
+          "valorTotal": 44.7
+        },
+        {
+          "descricao": "AGUA MINERAL 1,5L",
+          "quantidade": 1,
+          "valorUnitario": 3.5,
+          "valorTotal": 3.5
+        },
+        {
+          "descricao": "CADERNO 96 FLS",
+          "quantidade": 3,
+          "valorUnitario": 14.9,
+          "valorTotal": 44.7
+        },
+        {
+          "descricao": "BANANA PRATA KG",
+          "quantidade": 2.196,
+          "valorUnitario": 6.99,
+          "valorTotal": 15.35
+        },
+        {
+          "descricao": "TOMATE ITALIANO KG",
+          "quantidade": 2.679,
+          "valorUnitario": 7.49,
+          "valorTotal": 20.07
+        },
+        {
+          "descricao": "FEIJAO CARIOCA 1KG",
+          "quantidade": 1,
+          "valorUnitario": 8.49,
+          "valorTotal": 8.49
+        },
+        {
+          "descricao": "PAO FRANCES KG",
+          "quantidade": 0.224,
+          "valorUnitario": 16.9,
+          "valorTotal": 3.79
+        }
+      ],
+      "subtotal": 140.6,
+      "desconto": 0,
+      "total": 140.6,
+      "formaPagamento": "CARTAO CREDITO",
+      "chaveAcesso": "35240655550418000164650010000000231217019779"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-024",
+    "imagem": "imagens/doc-024.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "LOJA DE UTILIDADES CASA",
+        "cnpj": "89.912.966/0001-09"
+      },
+      "emissao": "2024-05-09T18:33:00-03:00",
+      "itens": [
+        {
+          "descricao": "REFEICAO SELF SERVICE KG",
+          "quantidade": 1.772,
+          "valorUnitario": 69.9,
+          "valorTotal": 123.86
+        },
+        {
+          "descricao": "AGUA MINERAL 1,5L",
+          "quantidade": 1,
+          "valorUnitario": 3.5,
+          "valorTotal": 3.5
+        },
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 3,
+          "valorUnitario": 8.99,
+          "valorTotal": 26.97
+        },
+        {
+          "descricao": "CAFE TORRADO 500G",
+          "quantidade": 1,
+          "valorUnitario": 18.49,
+          "valorTotal": 18.49
+        },
+        {
+          "descricao": "DETERGENTE 500ML",
+          "quantidade": 3,
+          "valorUnitario": 2.79,
+          "valorTotal": 8.37
+        },
+        {
+          "descricao": "BANANA PRATA KG",
+          "quantidade": 2.191,
+          "valorUnitario": 6.99,
+          "valorTotal": 15.32
+        },
+        {
+          "descricao": "LEITE INTEGRAL 1L",
+          "quantidade": 3,
+          "valorUnitario": 4.19,
+          "valorTotal": 12.57
+        }
+      ],
+      "subtotal": 209.08,
+      "desconto": 0,
+      "total": 209.08,
+      "formaPagamento": "CARTAO DEBITO",
+      "chaveAcesso": "35240589912966000109650010000000241977792660"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-025",
+    "imagem": "imagens/doc-025.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "MERCADO BOM PRECO LTDA",
+        "cnpj": "32.046.455/0001-34"
+      },
+      "emissao": "2024-04-23T11:10:00-03:00",
+      "itens": [
+        {
+          "descricao": "DETERGENTE 500ML",
+          "quantidade": 1,
+          "valorUnitario": 2.79,
+          "valorTotal": 2.79
+        },
+        {
+          "descricao": "ARROZ TIPO 1 5KG",
+          "quantidade": 2,
+          "valorUnitario": 27.9,
+          "valorTotal": 55.8
+        },
+        {
+          "descricao": "DETERGENTE 500ML",
+          "quantidade": 3,
+          "valorUnitario": 2.79,
+          "valorTotal": 8.37
+        },
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 3,
+          "valorUnitario": 8.99,
+          "valorTotal": 26.97
+        },
+        {
+          "descricao": "CAFE TORRADO 500G",
+          "quantidade": 3,
+          "valorUnitario": 18.49,
+          "valorTotal": 55.47
+        },
+        {
+          "descricao": "BANANA PRATA KG",
+          "quantidade": 1.76,
+          "valorUnitario": 6.99,
+          "valorTotal": 12.3
+        },
+        {
+          "descricao": "REFEICAO SELF SERVICE KG",
+          "quantidade": 2.24,
+          "valorUnitario": 69.9,
+          "valorTotal": 156.58
+        }
+      ],
+      "subtotal": 318.28,
+      "desconto": 0,
+      "total": 318.28,
+      "formaPagamento": "PIX",
+      "chaveAcesso": "35240432046455000134650010000000251658723130"
+    },
+    "errosSimulados": [
+      "item omitido",
+      "total com um dígito mal lido (+5,00)"
+    ]
+  },
+  {
+    "id": "doc-026",
+    "imagem": "imagens/doc-026.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "POSTO CAMINHO CERTO",
+        "cnpj": "97.246.170/0001-92"
+      },
+      "emissao": "2024-03-15T13:31:00-03:00",
+      "itens": [
+        {
+          "descricao": "MANTEIGA 200G",
+          "quantidade": 2,
+          "valorUnitario": 12.5,
+          "valorTotal": 25
+        },
+        {
+          "descricao": "SABONETE 90G",
+          "quantidade": 1,
+          "valorUnitario": 1.99,
+          "valorTotal": 1.99
+        },
+        {
+          "descricao": "LEITE INTEGRAL 1L",
+          "quantidade": 3,
+          "valorUnitario": 4.19,
+          "valorTotal": 12.57
+        },
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 3,
+          "valorUnitario": 8.99,
+          "valorTotal": 26.97
+        },
+        {
+          "descricao": "MANTEIGA 200G",
+          "quantidade": 1,
+          "valorUnitario": 12.5,
+          "valorTotal": 12.5
+        },
+        {
+          "descricao": "ARROZ TIPO 1 5KG",
+          "quantidade": 2,
+          "valorUnitario": 27.9,
+          "valorTotal": 55.8
+        }
+      ],
+      "subtotal": 134.83,
+      "desconto": 0,
+      "total": 134.83,
+      "formaPagamento": "CARTAO DEBITO",
+      "chaveAcesso": "35240397246170000192650010000000261427124663"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-027",
+    "imagem": "imagens/doc-027.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "FARMACIA SAUDE TOTAL",
+        "cnpj": "28.428.468/0001-09"
+      },
+      "emissao": "2024-07-16T09:00:00-03:00",
+      "itens": [
+        {
+          "descricao": "AGUA MINERAL 1,5L",
+          "quantidade": 3,
+          "valorUnitario": 3.5,
+          "valorTotal": 10.5
+        },
+        {
+          "descricao": "FEIJAO CARIOCA 1KG",
+          "quantidade": 2,
+          "valorUnitario": 8.49,
+          "valorTotal": 16.98
+        },
+        {
+          "descricao": "LEITE INTEGRAL 1L",
+          "quantidade": 2,
+          "valorUnitario": 4.19,
+          "valorTotal": 8.38
+        },
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 3,
+          "valorUnitario": 8.99,
+          "valorTotal": 26.97
+        },
+        {
+          "descricao": "REFEICAO SELF SERVICE KG",
+          "quantidade": 1.956,
+          "valorUnitario": 69.9,
+          "valorTotal": 136.72
+        },
+        {
+          "descricao": "FEIJAO CARIOCA 1KG",
+          "quantidade": 2,
+          "valorUnitario": 8.49,
+          "valorTotal": 16.98
+        }
+      ],
+      "subtotal": 216.53,
+      "desconto": 0,
+      "total": 216.53,
+      "formaPagamento": "PIX",
+      "chaveAcesso": "35240728428468000109650010000000271433806771"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-028",
+    "imagem": "imagens/doc-028.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "POSTO CAMINHO CERTO",
+        "cnpj": "11.769.050/0001-54"
+      },
+      "emissao": "2024-09-14T08:00:00-03:00",
+      "itens": [
+        {
+          "descricao": "AGUA MINERAL 1,5L",
+          "quantidade": 1,
+          "valorUnitario": 3.5,
+          "valorTotal": 3.5
+        }
+      ],
+      "subtotal": 3.5,
+      "desconto": 0,
+      "total": 3.5,
+      "formaPagamento": "DINHEIRO",
+      "chaveAcesso": "35240911769050000154650010000000281822813281"
+    },
+    "errosSimulados": [
+      "total com um dígito mal lido (+5,00)"
+    ]
+  },
+  {
+    "id": "doc-029",
+    "imagem": "imagens/doc-029.jpg",
+    "gabarito": {
+      "tipo": "cupom",
+      "emitente": {
+        "nome": "MERCADO BOM PRECO LTDA",
+        "cnpj": "34.433.682/0001-48"
+      },
+      "emissao": "2024-04-13T08:37:00-03:00",
+      "itens": [
+        {
+          "descricao": "PAO FRANCES KG",
+          "quantidade": 1.025,
+          "valorUnitario": 16.9,
+          "valorTotal": 17.32
+        },
+        {
+          "descricao": "SABONETE 90G",
+          "quantidade": 2,
+          "valorUnitario": 1.99,
+          "valorTotal": 3.98
+        },
+        {
+          "descricao": "GASOLINA COMUM L",
+          "quantidade": 2.272,
+          "valorUnitario": 5.89,
+          "valorTotal": 13.38
+        },
+        {
+          "descricao": "TOMATE ITALIANO KG",
+          "quantidade": 0.333,
+          "valorUnitario": 7.49,
+          "valorTotal": 2.49
+        },
+        {
+          "descricao": "DIPIRONA 500MG 10CP",
+          "quantidade": 3,
+          "valorUnitario": 8.99,
+          "valorTotal": 26.97
+        },
+        {
+          "descricao": "MANTEIGA 200G",
+          "quantidade": 2,
+          "valorUnitario": 12.5,
+          "valorTotal": 25
+        },
+        {
+          "descricao": "PAO FRANCES KG",
+          "quantidade": 0.452,
+          "valorUnitario": 16.9,
+          "valorTotal": 7.64
+        }
+      ],
+      "subtotal": 96.78,
+      "desconto": 0,
+      "total": 96.78,
+      "formaPagamento": "PIX",
+      "chaveAcesso": "35240434433682000148650010000000291408603553"
+    },
+    "errosSimulados": []
+  },
+  {
+    "id": "doc-030",
+    "imagem": "imagens/doc-030.jpg",
+    "gabarito": {
+      "tipo": "recibo",
+      "emitente": {
+        "nome": "HORTIFRUTI VERDE VIDA",
+        "cnpj": "99.980.980/0001-01"
+      },
+      "emissao": "2024-01-09T16:15:00-03:00",
+      "itens": [
+        {
+          "descricao": "MANTEIGA 200G",
+          "quantidade": 2,
+          "valorUnitario": 12.5,
+          "valorTotal": 25
+        }
+      ],
+      "subtotal": 25,
+      "desconto": 0,
+      "total": 25,
+      "formaPagamento": "DINHEIRO"
+    },
+    "errosSimulados": []
+  }
+]

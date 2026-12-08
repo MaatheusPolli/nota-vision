@@ -1,0 +1,38 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_20",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "MERCADO BOM PRECO LTDA",
+      "cnpj": "58.163.308/0001-38"
+    },
+    "emissao": "2024-07-06T19:00:00-03:00",
+    "itens": [
+      {
+        "descricao": "CAFE TORRADO 500G",
+        "quantidade": 1,
+        "valorUnitario": 18.49,
+        "valorTotal": 18.49
+      },
+      {
+        "descricao": "LEITE INTEGRAL 1L",
+        "quantidade": 1,
+        "valorUnitario": 4.19,
+        "valorTotal": 4.19
+      }
+    ],
+    "subtotal": 59.66,
+    "desconto": 0,
+    "total": 59.66,
+    "formaPagamento": "DINHEIRO",
+    "chaveAcesso": "35240758163308000138650010000000211305747326",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1680,
+    "outputTokens": 340,
+    "cacheReadTokens": 1300
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_14",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "PADARIA PAO DOURADO",
+      "cnpj": "11.804.339/0001-67"
+    },
+    "emissao": "2024-07-05T20:31:00-03:00",
+    "itens": [
+      {
+        "descricao": "PAO FRANCES KG",
+        "quantidade": 1.133,
+        "valorUnitario": 16.9,
+        "valorTotal": 19.15
+      }
+    ],
+    "subtotal": 19.15,
+    "desconto": 0.96,
+    "total": 18.19,
+    "formaPagamento": "CARTAO CREDITO",
+    "chaveAcesso": "35240711804339000167650010000000151522058812",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1640,
+    "outputTokens": 295,
+    "cacheReadTokens": 1300
+  }
+}

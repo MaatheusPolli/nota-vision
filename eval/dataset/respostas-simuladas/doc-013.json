@@ -1,0 +1,50 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_12",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "FARMACIA SAUDE TOTAL",
+      "cnpj": "93.224.188/0001-32"
+    },
+    "emissao": "2024-04-17T08:38:00-03:00",
+    "itens": [
+      {
+        "descricao": "TOMATE ITALIANO KG",
+        "quantidade": 2.682,
+        "valorUnitario": 7.49,
+        "valorTotal": 20.09
+      },
+      {
+        "descricao": "REFEICAO SELF SERVICE KG",
+        "quantidade": 1.983,
+        "valorUnitario": 69.9,
+        "valorTotal": 138.61
+      },
+      {
+        "descricao": "SABONETE 90G",
+        "quantidade": 3,
+        "valorUnitario": 1.99,
+        "valorTotal": 5.97
+      },
+      {
+        "descricao": "CADERNO 96 FLS",
+        "quantidade": 2,
+        "valorUnitario": 14.9,
+        "valorTotal": 29.8
+      }
+    ],
+    "subtotal": 194.47,
+    "desconto": 0,
+    "total": 194.47,
+    "formaPagamento": "DINHEIRO",
+    "chaveAcesso": "35240493224188000132650010000000131590798533",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1760,
+    "outputTokens": 430,
+    "cacheReadTokens": 1300
+  }
+}

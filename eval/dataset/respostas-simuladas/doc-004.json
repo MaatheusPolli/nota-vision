@@ -1,0 +1,68 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_3",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "FARMACIA SAUDE TOTAL",
+      "cnpj": "43.798.807/0001-24"
+    },
+    "emissao": "2024-05-23T18:30:00-03:00",
+    "itens": [
+      {
+        "descricao": "GASOLINA COMUM L",
+        "quantidade": 2.076,
+        "valorUnitario": 5.89,
+        "valorTotal": 12.23
+      },
+      {
+        "descricao": "FEIJAO CARIOCA 1KG",
+        "quantidade": 3,
+        "valorUnitario": 8.49,
+        "valorTotal": 25.47
+      },
+      {
+        "descricao": "PAO FRANCES KG",
+        "quantidade": 1.982,
+        "valorUnitario": 16.9,
+        "valorTotal": 33.5
+      },
+      {
+        "descricao": "CAFE TORRADO 500G",
+        "quantidade": 1,
+        "valorUnitario": 18.49,
+        "valorTotal": 18.49
+      },
+      {
+        "descricao": "ARROZ TIPO 1 5KG",
+        "quantidade": 3,
+        "valorUnitario": 27.9,
+        "valorTotal": 83.7
+      },
+      {
+        "descricao": "REFEICAO SELF SERVICE KG",
+        "quantidade": 0.362,
+        "valorUnitario": 69.9,
+        "valorTotal": 25.3
+      },
+      {
+        "descricao": "REFEICAO SELF SERVICE KG",
+        "quantidade": 0.667,
+        "valorUnitario": 69.9,
+        "valorTotal": 46.62
+      }
+    ],
+    "subtotal": 245.31,
+    "desconto": 0,
+    "total": 245.31,
+    "formaPagamento": "CARTAO DEBITO",
+    "chaveAcesso": "35240543798807000124650010000000041350096283",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1880,
+    "outputTokens": 565,
+    "cacheReadTokens": 1300
+  }
+}

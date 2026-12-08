@@ -1,0 +1,56 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_21",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "PADARIA PAO DOURADO",
+      "cnpj": "76.063.261/0001-12"
+    },
+    "emissao": "2024-01-04T09:21:00-03:00",
+    "itens": [
+      {
+        "descricao": "DETERGENTE 500ML",
+        "quantidade": 3,
+        "valorUnitario": 2.79,
+        "valorTotal": 8.37
+      },
+      {
+        "descricao": "BANANA PRATA KG",
+        "quantidade": 1.133,
+        "valorUnitario": 6.99,
+        "valorTotal": 7.92
+      },
+      {
+        "descricao": "DIPIRONA 500MG 10CP",
+        "quantidade": 1,
+        "valorUnitario": 8.99,
+        "valorTotal": 8.99
+      },
+      {
+        "descricao": "CAFE TORRADO 500G",
+        "quantidade": 3,
+        "valorUnitario": 18.49,
+        "valorTotal": 55.47
+      },
+      {
+        "descricao": "AGUA MINERAL 1,5L",
+        "quantidade": 2,
+        "valorUnitario": 3.5,
+        "valorTotal": 7
+      }
+    ],
+    "subtotal": 87.75,
+    "desconto": 0,
+    "total": 87.75,
+    "formaPagamento": "CARTAO DEBITO",
+    "chaveAcesso": "35240176063261000112650010000000221693794199",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1800,
+    "outputTokens": 475,
+    "cacheReadTokens": 1300
+  }
+}

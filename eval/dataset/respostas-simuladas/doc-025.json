@@ -1,0 +1,62 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_24",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "MERCADO BOM PRECO LTDA",
+      "cnpj": "32.046.455/0001-34"
+    },
+    "emissao": "2024-04-23T11:10:00-03:00",
+    "itens": [
+      {
+        "descricao": "DETERGENTE 500ML",
+        "quantidade": 1,
+        "valorUnitario": 2.79,
+        "valorTotal": 2.79
+      },
+      {
+        "descricao": "ARROZ TIPO 1 5KG",
+        "quantidade": 2,
+        "valorUnitario": 27.9,
+        "valorTotal": 55.8
+      },
+      {
+        "descricao": "DETERGENTE 500ML",
+        "quantidade": 3,
+        "valorUnitario": 2.79,
+        "valorTotal": 8.37
+      },
+      {
+        "descricao": "DIPIRONA 500MG 10CP",
+        "quantidade": 3,
+        "valorUnitario": 8.99,
+        "valorTotal": 26.97
+      },
+      {
+        "descricao": "CAFE TORRADO 500G",
+        "quantidade": 3,
+        "valorUnitario": 18.49,
+        "valorTotal": 55.47
+      },
+      {
+        "descricao": "BANANA PRATA KG",
+        "quantidade": 1.76,
+        "valorUnitario": 6.99,
+        "valorTotal": 12.3
+      }
+    ],
+    "subtotal": 318.28,
+    "desconto": 0,
+    "total": 323.28,
+    "formaPagamento": "PIX",
+    "chaveAcesso": "35240432046455000134650010000000251658723130",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1840,
+    "outputTokens": 520,
+    "cacheReadTokens": 1300
+  }
+}

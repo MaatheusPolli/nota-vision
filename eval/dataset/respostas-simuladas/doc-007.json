@@ -1,0 +1,50 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_6",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "LOJA DE UTILIDADES CASA",
+      "cnpj": "08.717.030/0001-25"
+    },
+    "emissao": "2024-02-04T08:32:00-03:00",
+    "itens": [
+      {
+        "descricao": "ARROZ TIPO 1 5KG",
+        "quantidade": 3,
+        "valorUnitario": 27.9,
+        "valorTotal": 83.7
+      },
+      {
+        "descricao": "DETERGENTE 500ML",
+        "quantidade": 2,
+        "valorUnitario": 2.79,
+        "valorTotal": 5.58
+      },
+      {
+        "descricao": "REFEICAO SELF SERVICE KG",
+        "quantidade": 0.896,
+        "valorUnitario": 69.9,
+        "valorTotal": 62.63
+      },
+      {
+        "descricao": "PAO FRANCES KG",
+        "quantidade": 0.555,
+        "valorUnitario": 16.9,
+        "valorTotal": 9.38
+      }
+    ],
+    "subtotal": 161.29,
+    "desconto": 0,
+    "total": 161.29,
+    "formaPagamento": "CARTAO CREDITO",
+    "chaveAcesso": "35240208717030000125050010000000071541486101",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1760,
+    "outputTokens": 430,
+    "cacheReadTokens": 1300
+  }
+}

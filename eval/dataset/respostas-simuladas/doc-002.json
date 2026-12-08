@@ -1,0 +1,44 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_1",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "FARMACIA SAUDE TOTAL",
+      "cnpj": "47.123.961/0001-57"
+    },
+    "emissao": "2024-09-26T09:10:00-03:00",
+    "itens": [
+      {
+        "descricao": "CADERNO 96 FLS",
+        "quantidade": 3,
+        "valorUnitario": 14.9,
+        "valorTotal": 44.7
+      },
+      {
+        "descricao": "PAO FRANCES KG",
+        "quantidade": 2.589,
+        "valorUnitario": 16.9,
+        "valorTotal": 43.75
+      },
+      {
+        "descricao": "DETERGENTE 500ML",
+        "quantidade": 2,
+        "valorUnitario": 2.79,
+        "valorTotal": 5.58
+      }
+    ],
+    "subtotal": 94.03,
+    "desconto": 0,
+    "total": 99.03,
+    "formaPagamento": "CARTAO DEBITO",
+    "chaveAcesso": "35240947123961000157650010000000021872504519",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1720,
+    "outputTokens": 385,
+    "cacheReadTokens": 1300
+  }
+}

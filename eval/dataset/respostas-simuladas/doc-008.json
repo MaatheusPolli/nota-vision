@@ -1,0 +1,56 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_7",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "PAPELARIA ESCOLAR ABC",
+      "cnpj": "73.720.116/0001-79"
+    },
+    "emissao": "2024-07-14T08:22:00-03:00",
+    "itens": [
+      {
+        "descricao": "GAS0LINA C0MUM L",
+        "quantidade": 1.786,
+        "valorUnitario": 5.89,
+        "valorTotal": 10.52
+      },
+      {
+        "descricao": "CADERNO 96 FLS",
+        "quantidade": 3,
+        "valorUnitario": 14.9,
+        "valorTotal": 44.7
+      },
+      {
+        "descricao": "PAO FRANCES KG",
+        "quantidade": 0.58,
+        "valorUnitario": 16.9,
+        "valorTotal": 9.8
+      },
+      {
+        "descricao": "AGUA MINERAL 1,5L",
+        "quantidade": 1,
+        "valorUnitario": 3.5,
+        "valorTotal": 3.5
+      },
+      {
+        "descricao": "DETERGENTE 500ML",
+        "quantidade": 1,
+        "valorUnitario": 2.79,
+        "valorTotal": 2.79
+      }
+    ],
+    "subtotal": 71.31,
+    "desconto": 0,
+    "total": 71.31,
+    "formaPagamento": "CARTAO CREDITO",
+    "chaveAcesso": "35240773720116000179650010000000081776775517",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1800,
+    "outputTokens": 475,
+    "cacheReadTokens": 1300
+  }
+}

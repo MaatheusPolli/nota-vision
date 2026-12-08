@@ -1,0 +1,68 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_13",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "RESTAURANTE SABOR CASEIRO",
+      "cnpj": "54.113.616/0001-06"
+    },
+    "emissao": "2024-09-03T07:43:00-03:00",
+    "itens": [
+      {
+        "descricao": "DETERGENTE 500ML",
+        "quantidade": 2,
+        "valorUnitario": 2.79,
+        "valorTotal": 5.58
+      },
+      {
+        "descricao": "CAFE TORRADO 500G",
+        "quantidade": 1,
+        "valorUnitario": 18.49,
+        "valorTotal": 18.49
+      },
+      {
+        "descricao": "DIPIRONA 500MG 10CP",
+        "quantidade": 1,
+        "valorUnitario": 8.99,
+        "valorTotal": 8.99
+      },
+      {
+        "descricao": "LEITE INTEGRAL 1L",
+        "quantidade": 2,
+        "valorUnitario": 4.19,
+        "valorTotal": 8.38
+      },
+      {
+        "descricao": "PAO FRANCES KG",
+        "quantidade": 1.995,
+        "valorUnitario": 16.9,
+        "valorTotal": 33.72
+      },
+      {
+        "descricao": "PAO FRANCES KG",
+        "quantidade": 2.341,
+        "valorUnitario": 16.9,
+        "valorTotal": 39.56
+      },
+      {
+        "descricao": "AGUA MINERAL 1,5L",
+        "quantidade": 1,
+        "valorUnitario": 3.5,
+        "valorTotal": 3.5
+      }
+    ],
+    "subtotal": 118.22,
+    "desconto": 0,
+    "total": 118.22,
+    "formaPagamento": "CARTAO CREDITO",
+    "chaveAcesso": "35240954113616000106650010000000141137402069",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1880,
+    "outputTokens": 565,
+    "cacheReadTokens": 1300
+  }
+}

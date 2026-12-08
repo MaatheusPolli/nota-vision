@@ -1,0 +1,31 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_9",
+  "input": {
+    "tipo": "recibo",
+    "emitente": {
+      "nome": "PAPELARIA ESCOLAR ABC",
+      "cnpj": "19.237.869/0001-82"
+    },
+    "emissao": "2024-02-20T19:47:00-03:00",
+    "itens": [
+      {
+        "descricao": "BANANA PRATA KG",
+        "quantidade": 1.018,
+        "valorUnitario": 6.99,
+        "valorTotal": 7.12
+      }
+    ],
+    "subtotal": 7.12,
+    "desconto": 0.36,
+    "total": 6.76,
+    "formaPagamento": "PIX",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1640,
+    "outputTokens": 295,
+    "cacheReadTokens": 1300
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_0",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "LOJA DE UTILIDADES CASA",
+      "cnpj": "59.802.455/0001-73"
+    },
+    "emissao": "2024-05-21T07:49:00-03:00",
+    "itens": [
+      {
+        "descricao": "GASOLINA COMUM L",
+        "quantidade": 1.679,
+        "valorUnitario": 5.89,
+        "valorTotal": 9.89
+      },
+      {
+        "descricao": "GASOLINA COMUM L",
+        "quantidade": 1.856,
+        "valorUnitario": 5.89,
+        "valorTotal": 10.93
+      },
+      {
+        "descricao": "ARROZ TIPO 1 5KG",
+        "quantidade": 3,
+        "valorUnitario": 27.9,
+        "valorTotal": 83.7
+      },
+      {
+        "descricao": "PAO FRANCES KG",
+        "quantidade": 1.79,
+        "valorUnitario": 16.9,
+        "valorTotal": 30.25
+      },
+      {
+        "descricao": "LEITE INTEGRAL 1L",
+        "quantidade": 1,
+        "valorUnitario": 4.19,
+        "valorTotal": 4.19
+      },
+      {
+        "descricao": "CADERNO 96 FLS",
+        "quantidade": 1,
+        "valorUnitario": 14.9,
+        "valorTotal": 14.9
+      }
+    ],
+    "subtotal": 153.86,
+    "desconto": 7.69,
+    "total": 146.17,
+    "formaPagamento": "DINHEIRO",
+    "chaveAcesso": "35240559802455000173650010000000011767273895",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1840,
+    "outputTokens": 520,
+    "cacheReadTokens": 1300
+  }
+}

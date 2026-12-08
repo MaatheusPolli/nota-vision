@@ -1,0 +1,38 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_17",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "MERCADO BOM PRECO LTDA",
+      "cnpj": "23.087.783/0001-98"
+    },
+    "emissao": "2024-02-02T11:30:00-03:00",
+    "itens": [
+      {
+        "descricao": "LEITE INTEGRAL 1L",
+        "quantidade": 1,
+        "valorUnitario": 4.19,
+        "valorTotal": 4.19
+      },
+      {
+        "descricao": "MANTEIGA 200G",
+        "quantidade": 1,
+        "valorUnitario": 12.5,
+        "valorTotal": 12.5
+      }
+    ],
+    "subtotal": 16.69,
+    "desconto": 0.83,
+    "total": 20.86,
+    "formaPagamento": "CARTAO DEBITO",
+    "chaveAcesso": "35240223087783000198650010000000181434753418",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1680,
+    "outputTokens": 340,
+    "cacheReadTokens": 1300
+  }
+}

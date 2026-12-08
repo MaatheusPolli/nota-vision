@@ -1,0 +1,56 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_5",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "RESTAURANTE SABOR CASEIRO",
+      "cnpj": "17.092.095/0001-13"
+    },
+    "emissao": "2024-08-18T12:05:00-03:00",
+    "itens": [
+      {
+        "descricao": "CAFE TORRADO 500G",
+        "quantidade": 3,
+        "valorUnitario": 18.49,
+        "valorTotal": 55.47
+      },
+      {
+        "descricao": "AGUA MINERAL 1,5L",
+        "quantidade": 2,
+        "valorUnitario": 3.5,
+        "valorTotal": 7
+      },
+      {
+        "descricao": "ARROZ TIPO 1 5KG",
+        "quantidade": 2,
+        "valorUnitario": 27.9,
+        "valorTotal": 55.8
+      },
+      {
+        "descricao": "DETERGENTE 500ML",
+        "quantidade": 1,
+        "valorUnitario": 2.79,
+        "valorTotal": 2.79
+      },
+      {
+        "descricao": "LEITE INTEGRAL 1L",
+        "quantidade": 1,
+        "valorUnitario": 4.19,
+        "valorTotal": 4.19
+      }
+    ],
+    "subtotal": 125.25,
+    "desconto": 0,
+    "total": 125.25,
+    "formaPagamento": "CARTAO CREDITO",
+    "chaveAcesso": "35240817092095000113650010000000061031078078",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1800,
+    "outputTokens": 475,
+    "cacheReadTokens": 1300
+  }
+}

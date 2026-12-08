@@ -1,0 +1,38 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_16",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "PADARIA PAO DOURADO",
+      "cnpj": "72.136.957/0001-70"
+    },
+    "emissao": "2024-05-21T09:39:00-03:00",
+    "itens": [
+      {
+        "descricao": "REFEICAO SELF SERVICE KG",
+        "quantidade": 1.613,
+        "valorUnitario": 69.9,
+        "valorTotal": 112.75
+      },
+      {
+        "descricao": "TOMATE ITALIANO KG",
+        "quantidade": 1.448,
+        "valorUnitario": 7.49,
+        "valorTotal": 10.85
+      }
+    ],
+    "subtotal": 123.6,
+    "desconto": 0,
+    "total": 123.6,
+    "formaPagamento": "DINHEIRO",
+    "chaveAcesso": "35240572136957000170650010000000171839752559",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1680,
+    "outputTokens": 340,
+    "cacheReadTokens": 1300
+  }
+}

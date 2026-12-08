@@ -1,0 +1,62 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_11",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "HORTIFRUTI VERDE VIDA",
+      "cnpj": "26.959.388/0001-46"
+    },
+    "emissao": "2024-05-10T07:36:00-03:00",
+    "itens": [
+      {
+        "descricao": "REFEICAO SELF SERVICE KG",
+        "quantidade": 1.43,
+        "valorUnitario": 69.9,
+        "valorTotal": 99.96
+      },
+      {
+        "descricao": "TOMATE ITALIANO KG",
+        "quantidade": 2.518,
+        "valorUnitario": 7.49,
+        "valorTotal": 18.86
+      },
+      {
+        "descricao": "TOMATE ITALIANO KG",
+        "quantidade": 1.369,
+        "valorUnitario": 7.49,
+        "valorTotal": 10.25
+      },
+      {
+        "descricao": "CAFE TORRADO 500G",
+        "quantidade": 1,
+        "valorUnitario": 18.49,
+        "valorTotal": 18.49
+      },
+      {
+        "descricao": "AGUA MINERAL 1,5L",
+        "quantidade": 3,
+        "valorUnitario": 3.5,
+        "valorTotal": 10.5
+      },
+      {
+        "descricao": "DETERGENTE 500ML",
+        "quantidade": 2,
+        "valorUnitario": 2.79,
+        "valorTotal": 5.58
+      }
+    ],
+    "subtotal": 163.64,
+    "desconto": 8.18,
+    "total": 155.46,
+    "formaPagamento": "PIX",
+    "chaveAcesso": "35240526959388000146650010000000121510334524",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1840,
+    "outputTokens": 520,
+    "cacheReadTokens": 1300
+  }
+}

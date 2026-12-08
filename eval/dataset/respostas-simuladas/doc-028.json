@@ -1,0 +1,32 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_27",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "POSTO CAMINHO CERTO",
+      "cnpj": "11.769.050/0001-54"
+    },
+    "emissao": "2024-09-14T08:00:00-03:00",
+    "itens": [
+      {
+        "descricao": "AGUA MINERAL 1,5L",
+        "quantidade": 1,
+        "valorUnitario": 3.5,
+        "valorTotal": 3.5
+      }
+    ],
+    "subtotal": 3.5,
+    "desconto": 0,
+    "total": 8.5,
+    "formaPagamento": "DINHEIRO",
+    "chaveAcesso": "35240911769050000154650010000000281822813281",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1640,
+    "outputTokens": 295,
+    "cacheReadTokens": 1300
+  }
+}

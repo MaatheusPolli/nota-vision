@@ -1,0 +1,62 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_25",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "POSTO CAMINHO CERTO",
+      "cnpj": "97.246.170/0001-92"
+    },
+    "emissao": "2024-03-15T13:31:00-03:00",
+    "itens": [
+      {
+        "descricao": "MANTEIGA 200G",
+        "quantidade": 2,
+        "valorUnitario": 12.5,
+        "valorTotal": 25
+      },
+      {
+        "descricao": "SABONETE 90G",
+        "quantidade": 1,
+        "valorUnitario": 1.99,
+        "valorTotal": 1.99
+      },
+      {
+        "descricao": "LEITE INTEGRAL 1L",
+        "quantidade": 3,
+        "valorUnitario": 4.19,
+        "valorTotal": 12.57
+      },
+      {
+        "descricao": "DIPIRONA 500MG 10CP",
+        "quantidade": 3,
+        "valorUnitario": 8.99,
+        "valorTotal": 26.97
+      },
+      {
+        "descricao": "MANTEIGA 200G",
+        "quantidade": 1,
+        "valorUnitario": 12.5,
+        "valorTotal": 12.5
+      },
+      {
+        "descricao": "ARROZ TIPO 1 5KG",
+        "quantidade": 2,
+        "valorUnitario": 27.9,
+        "valorTotal": 55.8
+      }
+    ],
+    "subtotal": 134.83,
+    "desconto": 0,
+    "total": 134.83,
+    "formaPagamento": "CARTAO DEBITO",
+    "chaveAcesso": "35240397246170000192650010000000261427124663",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1840,
+    "outputTokens": 520,
+    "cacheReadTokens": 1300
+  }
+}

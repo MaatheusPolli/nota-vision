@@ -1,0 +1,50 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_2",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "HORTIFRUTI VERDE VIDA",
+      "cnpj": "31.927.888/0001-64"
+    },
+    "emissao": "2024-04-05T20:22:00-03:00",
+    "itens": [
+      {
+        "descricao": "ARROZ TIPO 1 5KG",
+        "quantidade": 1,
+        "valorUnitario": 27.9,
+        "valorTotal": 27.9
+      },
+      {
+        "descricao": "BANANA PRATA KG",
+        "quantidade": 0.879,
+        "valorUnitario": 6.99,
+        "valorTotal": 6.14
+      },
+      {
+        "descricao": "DETERGENTE 500ML",
+        "quantidade": 3,
+        "valorUnitario": 2.79,
+        "valorTotal": 8.37
+      },
+      {
+        "descricao": "FEIJAO CARIOCA 1KG",
+        "quantidade": 3,
+        "valorUnitario": 8.49,
+        "valorTotal": 25.47
+      }
+    ],
+    "subtotal": 67.88,
+    "desconto": 0,
+    "total": 67.88,
+    "formaPagamento": "DINHEIRO",
+    "chaveAcesso": "35240431827888000164650010000000031979122550",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1760,
+    "outputTokens": 430,
+    "cacheReadTokens": 1300
+  }
+}

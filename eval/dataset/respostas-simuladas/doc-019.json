@@ -1,0 +1,44 @@
+{
+  "tipo": "tool_use",
+  "toolUseId": "toolu_sim_18",
+  "input": {
+    "tipo": "cupom",
+    "emitente": {
+      "nome": "PADARIA PAO DOURADO",
+      "cnpj": "45.652.491/0001-93"
+    },
+    "emissao": "2024-01-16T18:23:00-03:00",
+    "itens": [
+      {
+        "descricao": "LEITE INTEGRAL 1L",
+        "quantidade": 3,
+        "valorUnitario": 4.19,
+        "valorTotal": 12.57
+      },
+      {
+        "descricao": "CADERNO 96 FLS",
+        "quantidade": 1,
+        "valorUnitario": 14.9,
+        "valorTotal": 14.9
+      },
+      {
+        "descricao": "DIPIRONA 500MG 10CP",
+        "quantidade": 3,
+        "valorUnitario": 8.99,
+        "valorTotal": 26.97
+      }
+    ],
+    "subtotal": 54.44,
+    "desconto": 2.72,
+    "total": 51.72,
+    "formaPagamento": "PIX",
+    "chaveAcesso": "35240145652491000193650010000000191808445024",
+    "camposIncertos": []
+  },
+  "modelo": "simulado",
+  "uso": {
+    "inputTokens": 1720,
+    "outputTokens": 385,
+    "cacheReadTokens": 1300
+  }
+}
