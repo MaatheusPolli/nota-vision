@@ -1,0 +1,24 @@
+{
+  "name": "@nota-vision/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.129.0",
+    "@napi-rs/canvas": "^1.0.9",
+    "heic-convert": "^2.1.0",
+    "pdfjs-dist": "^4.10.38",
+    "sharp": "^0.35.5",
+    "zod": "^3.25.76",
+    "zod-to-json-schema": "^3.25.2"
+  },
+  "devDependencies": {
+    "@types/heic-convert": "^2.1.1"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

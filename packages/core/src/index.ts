@@ -1,0 +1,20 @@
+export const VERSION = '0.1.0';
+
+export * from './schema/documento.js';
+export * from './schema/item.js';
+export * from './schema/issue.js';
+export * from './validate/consistency/index.js';
+export * from './validate/confidence.js';
+export * from './ports/llm-vision.js';
+export * from './extract/tool-definition.js';
+export * from './extract/extractor.js';
+export * from './extract/custo.js';
+export { SYSTEM_PROMPT } from './extract/prompts/system.js';
+export { RecordedVisionClient } from './extract/recorded-client.js';
+export { AnthropicVisionClient, MODELO_PADRAO } from './extract/anthropic-client.js';
+export * from './ports/storage.js';
+export * from './preprocess/index.js';
+export * from './pipeline/process-document.js';
+export * from './pipeline/correcoes.js';
+export * from './export/to-json.js';
+export * from './export/to-csv.js';
