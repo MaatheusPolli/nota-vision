@@ -38,3 +38,6 @@ docs/post-linkedin.md
 
 # Relatórios de cobertura gerados
 coverage/
+
+# Documentação interna: não versionar
+docs/
