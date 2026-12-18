@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { api, ApiError, usd, type Documento, type Registro } from '../api';
 import { campoId, FieldForm } from '../components/FieldForm';
 import { ImageViewer } from '../components/ImageViewer';
@@ -10,6 +10,7 @@ export function ReviewPage({ id }: { id: string }) {
   const [doc, setDoc] = useState<Documento>();
   const [erro, setErro] = useState<{ msg: string; detalhes: string[] }>();
   const [salvando, setSalvando] = useState(false);
+  const envioEmAndamento = useRef(false);
 
   useEffect(() => {
     setReg(undefined);
@@ -30,7 +31,8 @@ export function ReviewPage({ id }: { id: string }) {
   };
 
   const salvar = useCallback(async () => {
-    if (!doc) return;
+    if (!doc || envioEmAndamento.current) return;
+    envioEmAndamento.current = true;
     setSalvando(true);
     setErro(undefined);
     try {
@@ -41,6 +43,7 @@ export function ReviewPage({ id }: { id: string }) {
     } catch (e) {
       setErro(e instanceof ApiError ? { msg: e.message, detalhes: e.detalhes } : { msg: String(e), detalhes: [] });
     } finally {
+      envioEmAndamento.current = false;
       setSalvando(false);
     }
   }, [doc, id]);
