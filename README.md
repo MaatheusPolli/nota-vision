@@ -56,7 +56,7 @@ Na UI de revisão, a imagem fica à esquerda e o formulário à direita. O campo
 
 ## Avaliação
 
-`pnpm eval` passa o dataset sintético (30 cupons e recibos renderizados, alguns rotacionados ou com ruído) pelo pipeline completo e escreve [`report/eval.md`](report/eval.md). A CI falha se a acurácia ficar abaixo de 90% ou se mais de 10% dos documentos saírem como `pronto` com algum erro.
+`pnpm eval` passa o dataset sintético (30 cupons e recibos renderizados, alguns rotacionados ou com ruído) pelo pipeline completo e escreve `report/eval.md` (gerado localmente, não versionado). A CI falha se a acurácia ficar abaixo de 90% ou se mais de 10% dos documentos saírem como `pronto` com algum erro.
 
 > ⚠️ Os números abaixo usam **respostas simuladas** do modelo (gabarito + erros típicos injetados com seed fixa). Eles validam o pipeline e as métricas, **não** a acurácia do Claude. Para números reais, rode `pnpm eval --real` (tem custo; grava as respostas) e depois `pnpm eval --gravadas`.
 
@@ -123,7 +123,7 @@ A CI nunca chama o LLM: o pipeline roda com respostas gravadas (`tests/fixtures/
 | `PUT` | `/revisao/:id` | `{ documento }` confirma a revisão e registra as correções |
 | `GET` | `/metricas` | custo total/médio, taxa de revisão, correções por campo |
 
-O webhook recebe `documento.processado` e `documento.revisado` (3 tentativas com backoff). Arquivos e registros são apagados depois de `RETENCAO_DIAS` (padrão 30); o bucket MinIO também tem regra de expiração.
+O webhook recebe `documento.processado` e `documento.revisado` (3 tentativas com backoff). Só são aceitos destinos públicos: IPs privados, de loopback ou link-local são recusados (inclusive após a resolução DNS) e redirecionamentos não são seguidos. Para um destino interno, liste o host em `WEBHOOK_HOSTS_PERMITIDOS`. Arquivos e registros são apagados depois de `RETENCAO_DIAS` (padrão 30); o bucket MinIO também tem regra de expiração.
 
 ## Estrutura
 
@@ -145,7 +145,7 @@ Etapas 1 a 6 concluídas (schema, pré-processamento, extração, pipeline/API e
 
 Pendências conhecidas:
 
-- etapa 7: dataset de avaliação e `report/eval.md` com acurácia por campo
+- avaliação com o modelo real (`pnpm eval --real`); os números publicados usam respostas simuladas
 - GIF da revisão no README
 
 ## Licença

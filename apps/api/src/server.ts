@@ -2,7 +2,7 @@ import { AnthropicVisionClient, MemoryStorage, type Storage } from '@nota-vision
 import pg from 'pg';
 import { buildApp } from './app.js';
 import { S3Storage } from './infra/s3-storage.js';
-import { criarWebhookSender } from './infra/webhook.js';
+import { criarWebhookSender, lerHostsPermitidos } from './infra/webhook.js';
 import { MemoryDocumentosRepo, type DocumentosRepo } from './repo/documentos-repo.js';
 import { PgDocumentosRepo } from './repo/pg-repo.js';
 import { DocumentosService } from './service.js';
@@ -21,15 +21,17 @@ const repo: DocumentosRepo = env.DATABASE_URL
   : new MemoryDocumentosRepo();
 const storage: Storage = env.S3_ENDPOINT ? S3Storage.fromEnv(env) : new MemoryStorage();
 
+const webhookHostsPermitidos = lerHostsPermitidos(env.WEBHOOK_HOSTS_PERMITIDOS);
+
 const service = new DocumentosService({
   repo,
   storage,
   llm: new AnthropicVisionClient(),
-  webhook: criarWebhookSender(),
+  webhook: criarWebhookSender({ hostsPermitidos: webhookHostsPermitidos }),
   retencaoDias: Number(env.RETENCAO_DIAS ?? 30),
 });
 
-const app = await buildApp({ service, repo, storage }, { logger: true, corsOrigin: env.CORS_ORIGIN });
+const app = await buildApp({ service, repo, storage, webhookHostsPermitidos }, { logger: true, corsOrigin: env.CORS_ORIGIN });
 
 const expurgo = async () => {
   const n = await service.expurgar().catch((e) => (app.log.error(e), 0));

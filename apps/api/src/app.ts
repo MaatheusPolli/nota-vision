@@ -11,6 +11,8 @@ export interface AppDeps {
   service: DocumentosService;
   repo: DocumentosRepo;
   storage: Storage;
+  /** Hosts internos que o webhook pode alcançar (WEBHOOK_HOSTS_PERMITIDOS). */
+  webhookHostsPermitidos?: string[];
 }
 
 export async function buildApp(deps: AppDeps, opts: { logger?: boolean; corsOrigin?: string } = {}): Promise<FastifyInstance> {

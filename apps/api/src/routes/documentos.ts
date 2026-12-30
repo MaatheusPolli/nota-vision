@@ -13,7 +13,7 @@ export const publico = ({ arquivoKey: _k, ...d }: DocumentoRegistro) => d;
 const exportavel = (d: DocumentoRegistro) =>
   d.dados && { id: d.id, status: d.status, documento: d.dados, confianca: d.confianca, issues: d.issues, custoUsd: d.custoUsd };
 
-export async function documentosRoutes(app: FastifyInstance, { service, repo, storage }: AppDeps) {
+export async function documentosRoutes(app: FastifyInstance, { service, repo, storage, webhookHostsPermitidos }: AppDeps) {
   app.post<{ Querystring: { aguardar?: string; webhook?: string } }>('/documentos', async (req, reply) => {
     const file = await req.file({ limits: { fileSize: TAMANHO_MAXIMO + 1 } });
     if (!file) return reply.code(400).send({ erro: 'envie o arquivo no campo multipart "arquivo"' });
@@ -21,7 +21,9 @@ export async function documentosRoutes(app: FastifyInstance, { service, repo, st
     if (!buf || file.file.truncated) return reply.code(413).send({ erro: 'arquivo excede o limite de 10 MB' });
 
     const webhookUrl = req.query.webhook;
-    if (webhookUrl && !webhookUrlValida(webhookUrl)) return reply.code(400).send({ erro: 'webhook deve ser uma URL http(s)' });
+    if (webhookUrl && !webhookUrlValida(webhookUrl, webhookHostsPermitidos)) {
+      return reply.code(400).send({ erro: 'webhook deve ser uma URL http(s) pública ou de um host liberado' });
+    }
 
     try {
       const reg = await service.receber(buf, { webhookUrl });

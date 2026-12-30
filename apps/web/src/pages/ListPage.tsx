@@ -54,7 +54,7 @@ export function ListPage({ apenasFila = false }: { apenasFila?: boolean }) {
         <h1 className="text-lg font-semibold">{apenasFila ? 'Fila de revisão' : 'Documentos'}</h1>
         <div className="flex items-center gap-3 text-sm">
           {!apenasFila && (
-            <select value={filtro} onChange={(e) => setFiltro(e.target.value as Status | '')} className="rounded-md border border-slate-300 bg-white px-2 py-1">
+            <select aria-label="Filtrar por status" value={filtro} onChange={(e) => setFiltro(e.target.value as Status | '')} className="rounded-md border border-slate-300 bg-white px-2 py-1">
               <option value="">todos</option>
               {Object.keys(STATUS_COR).map((s) => <option key={s}>{s}</option>)}
             </select>

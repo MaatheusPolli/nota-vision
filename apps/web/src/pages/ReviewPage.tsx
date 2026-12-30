@@ -13,15 +13,21 @@ export function ReviewPage({ id }: { id: string }) {
   const envioEmAndamento = useRef(false);
 
   useEffect(() => {
+    let atual = true; // resposta de um documento já deixado para trás é ignorada
     setReg(undefined);
+    setDoc(undefined);
     setErro(undefined);
     api
       .obter(id)
       .then((r) => {
+        if (!atual) return;
         setReg(r);
         setDoc(r.dados);
       })
-      .catch((e: Error) => setErro({ msg: e.message, detalhes: [] }));
+      .catch((e: Error) => atual && setErro({ msg: e.message, detalhes: [] }));
+    return () => {
+      atual = false;
+    };
   }, [id]);
 
   const focar = (campo: string) => {
@@ -31,7 +37,8 @@ export function ReviewPage({ id }: { id: string }) {
   };
 
   const salvar = useCallback(async () => {
-    if (!doc || envioEmAndamento.current) return;
+    // Enquanto o próximo carrega, `doc` ainda pode ser o anterior: nunca enviar sob outro id.
+    if (!doc || reg?.id !== id || envioEmAndamento.current) return;
     envioEmAndamento.current = true;
     setSalvando(true);
     setErro(undefined);
@@ -46,7 +53,7 @@ export function ReviewPage({ id }: { id: string }) {
       envioEmAndamento.current = false;
       setSalvando(false);
     }
-  }, [doc, id]);
+  }, [doc, reg, id]);
 
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
